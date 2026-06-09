@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Connect · St. Luke's Lutheran Church</title>
+<meta name="description" content="Reach the office, submit a prayer request, or just say hello. St. Luke's Lutheran Church, Richardson, Texas." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/site.css" />
+</head>
+<body data-page="connect">
+
+<svg width="0" height="0" style="position:absolute"><symbol id="cross" viewBox="0 0 24 36"><path d="M10 0h4v11h10v4H14v21h-4V15H0v-4h10z" fill="currentColor"/></symbol></svg>
+
+<nav class="nav">
+  <div class="nav-pill">
+    <a class="brand" href="index.html"><img class="mark" src="assets/logo-dove.png" alt="St. Luke's Lutheran Church" /> St. Luke's</a>
+    <div class="nav-links">
+      <a href="im-new.html">I'm New</a>
+      <a href="ministries.html">Ministries</a>
+      <a href="about.html">About</a>
+      <a href="events.html">Events</a>
+      <a href="media.html">Media</a>
+      <a href="connect.html">Connect</a>
+    </div>
+    <a class="nav-cta nav-cta--ghost" href="https://secure.myvanco.com/YJY7/home" target="_blank" rel="noopener">Give</a>
+    <a class="nav-cta" href="index.html#visit">Plan Your Visit <span class="ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <button class="burger" aria-label="Menu" id="burger"><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="overlay" id="overlay">
+  <a href="im-new.html">I'm New</a>
+  <a href="ministries.html">Ministries</a>
+  <a href="about.html">About</a>
+  <a href="events.html">Events</a>
+  <a href="media.html">Media</a>
+  <a href="connect.html">Connect</a>
+  <a href="https://secure.myvanco.com/YJY7/home" target="_blank" rel="noopener">Give</a>
+</div>
+
+<main class="events-page">
+  <div class="wrap">
+    <div class="page-hero reveal">
+      <img class="cross-emblem" src="assets/logo-dove.png" alt="" />
+      <span class="eyebrow">Connect</span>
+      <h1>We'd love to <em>hear from you</em>.</h1>
+      <p>A question, a prayer request, or just a hello. Reach the office below, or drop us a note and someone will get back to you.</p>
+    </div>
+  </div>
+</main>
+
+<section class="block" style="padding-top:24px">
+  <div class="wrap">
+    <dl class="deflist reveal" style="margin-top:0">
+      <div class="row"><dt>Email</dt><dd><a href="mailto:churchoffice@stlukeslutheranchurch.org">churchoffice@stlukeslutheranchurch.org</a></dd></div>
+      <div class="row"><dt>Phone</dt><dd><a href="tel:+19722348804">972-234-8804</a></dd></div>
+      <div class="row"><dt>Address</dt><dd>1210 W Belt Line Rd, Richardson, TX 75080</dd></div>
+      <div class="row"><dt>Sundays</dt><dd>Worship at 10:00 AM, in person and on Facebook Live</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="block" style="padding-top:0">
+  <div class="wrap">
+    <div class="form-grid">
+      <form class="form reveal" data-form="contact">
+        <h3>Send us a note</h3>
+        <p>Have a general comment or question? We'll get it to the right person.</p>
+        <div class="field"><label for="c-name">Name</label><input id="c-name" type="text" name="Name" required /></div>
+        <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" name="Email" required /></div>
+        <div class="field"><label for="c-phone">Phone (optional)</label><input id="c-phone" type="tel" name="Phone" /></div>
+        <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="Message" required></textarea></div>
+        <button class="btn btn-dark" type="submit">Send <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      </form>
+
+      <form class="form reveal" data-form="prayer">
+        <h3>Prayer request</h3>
+        <p>Our community would be honored to pray with you. Share as much or as little as you'd like.</p>
+        <div class="field"><label for="p-name">Name</label><input id="p-name" type="text" name="Name" required /></div>
+        <div class="field"><label for="p-email">Email</label><input id="p-email" type="email" name="Email" required /></div>
+        <div class="field"><label for="p-req">Prayer request</label><textarea id="p-req" name="Prayer Request" required></textarea></div>
+        <div class="field"><label for="p-phone">Phone (optional)</label><input id="p-phone" type="tel" name="Phone" placeholder="If you'd like a call back" /></div>
+        <button class="btn btn-dark" type="submit">Send <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      </form>
+    </div>
+    <p class="form-note reveal" style="margin-top:18px">Prefer email? Reach us any time at <a href="mailto:churchoffice@stlukeslutheranchurch.org" style="color:var(--clay)">churchoffice@stlukeslutheranchurch.org</a>.</p>
+  </div>
+</section>
+
+<section class="block" style="background:var(--cream-2)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">More ways to connect</span>
+      <h2 class="page-h">Stay close through the week.</h2>
+    </div>
+    <div class="cards">
+      <a class="card is-link reveal" href="https://us19.campaign-archive.com/?u=97481c91d6d0b06c2b0e7382e&amp;id=a20eaf71e8" target="_blank" rel="noopener">
+        <span class="kicker">Newsletter</span><h3>The Weekly Word</h3>
+        <p>Our weekly email with worship news, events, and a word of encouragement. Sign up on the homepage or read past issues.</p>
+        <span class="more">Read past issues <span class="arr">&rarr;</span></span>
+      </a>
+      <a class="card is-link reveal" href="https://secure.myvanco.com/YJY7/home" target="_blank" rel="noopener">
+        <span class="kicker">Give</span><h3>Give online</h3>
+        <p>Support the mission and ministries of St. Luke's securely through our giving portal.</p>
+        <span class="more">Give now <span class="arr">&rarr;</span></span>
+      </a>
+      <a class="card is-link reveal" href="ministries.html">
+        <span class="kicker">Get involved</span><h3>Find your place</h3>
+        <p>Bible studies, music, support groups, and dozens of ways to serve and belong, for every age and stage.</p>
+        <span class="more">Explore ministries <span class="arr">&rarr;</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="col">
+        <h4><img class="foot-mark" src="assets/logo-dove.png" alt="" /> St. Luke's Lutheran Church</h4>
+        <p>A community gathered around Jesus Christ, in Word and Sacrament. Lutheran (ELCA). All are welcome.</p>
+      </div>
+      <div class="col">
+        <h4>Visit</h4>
+        <p>1210 W Belt Line Rd<br>Richardson, TX 75080</p>
+        <a href="tel:+19722348804">972-234-8804</a>
+        <a href="mailto:churchoffice@stlukeslutheranchurch.org">churchoffice@stlukeslutheranchurch.org</a>
+        <p>Worship Sundays · 10:00 AM</p>
+      </div>
+      <div class="col">
+        <h4>Connect</h4>
+        <a href="https://www.facebook.com/StLukesLC/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/stlukeslutherantx/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://twitter.com/StLukesLuthera1" target="_blank" rel="noopener">X (Twitter)</a>
+        <a href="https://www.youtube.com/@st.lukeslutheranchurch" target="_blank" rel="noopener">YouTube</a>
+      </div>
+      <div class="col">
+        <h4>Resources</h4>
+        <a href="https://secure.myvanco.com/YJY7/home" target="_blank" rel="noopener">Give online</a>
+        <a href="events.html">Events</a>
+        <a href="media.html">Sermons &amp; podcast</a>
+        <a href="https://us19.campaign-archive.com/?u=97481c91d6d0b06c2b0e7382e&amp;id=a20eaf71e8" target="_blank" rel="noopener">Weekly Word</a>
+        <a href="https://drive.google.com/drive/folders/1ewEzJGwJjS2OtV4RElWpihvY2soueUdV?usp=sharing" target="_blank" rel="noopener">Bulletins</a>
+        <a href="https://www.elca.org/" target="_blank" rel="noopener">About the ELCA</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 St. Luke's Lutheran Church · Richardson, Texas</span>
+      <span>"Christ is all, and in all." — Colossians 3:11</span>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts/site.js" defer></script>
+</body>
+</html>
